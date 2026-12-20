@@ -4,7 +4,7 @@ An AI-powered online examination platform built with Flask and PostgreSQL. Exami
 
 ## Live Demo
 
-**Website:** https://ai-proctoring-detection.onrender.com
+https://ai-powered-proctoring-system.onrender.com
 
 **GitHub Repository:** https://github.com/Varshabachu050/AI_Proctoring_Detection
 
